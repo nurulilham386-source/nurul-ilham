@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nurul Ilham - Portofolio</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; padding: 0; background: #f4f4f4; color: #333; }
+        header { background: #2c3e50; color: white; padding: 2rem 1rem; text-align: center; }
+        .container { max-width: 800px; margin: 20px auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h1 { margin: 0; font-size: 2rem; }
+        h2 { color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        .info { margin: 10px 0; color: #666; }
+        .badge { background: #3498db; color: white; padding: 5px 12px; border-radius: 20px; display: inline-block; margin: 5px 2px; font-size: 0.9rem; }
+        .btn { display: inline-block; background: #27ae60; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 20px; }
+        .btn:hover { background: #219150; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>NURUL ILHAM</h1>
+    <p>Lulusan SMK Teknik Komputer dan Jaringan - 2025</p>
+</header>
+
+<div class="container">
+    <h2>Tentang Saya</h2>
+    <p>Halo, saya Nurul Ilham. Saya lulusan baru dari SMKs MIFTAHUL KHAER yang disiplin dan siap bekerja keras. Saya memiliki dasar IT yang kuat, namun saya sangat terbuka untuk bekerja di bidang apa saja (Admin, Gudang, Produksi, dll) demi memberikan kontribusi terbaik bagi perusahaan.</p>
+    
+    <div class="info">
+        📍 Tangerang | 📱 081299911311 | ✉️ nurulilham386@gmail.com
+    </div>
+
+    <h2>Pendidikan</h2>
+    <p><strong>SMKs MIFTAHUL KHAER</strong><br>Teknik Komputer dan Jaringan (Lulus Juni 2025)</p>
+
+    <h2>Pengalaman PKL</h2>
+    <p><strong>PT. KJA SARWONO AZHAR</strong> (2024)<br>
+    <em>Posisi: Staff Magang</em></p>
+    <ul>
+        <li>Membantu operasional dan administrasi harian.</li>
+        <li>Melakukan penginputan data dengan teliti.</li>
+        <li>Bekerja sama dalam tim untuk mencapai target pekerjaan.</li>
+    </ul>
+
+    <h2>Keahlian</h2>
+    <div>
+        <span class="badge">Microsoft Excel & Word</span>
+        <span class="badge">Input Data</span>
+        <span class="badge">Hardware & Networking</span>
+        <span class="badge">Disiplin & Jujur</span>
+        <span class="badge">Siap Kerja Shift</span>
+    </div>
+
+    <div style="text-align: center;">
+        <a href="https://wa.me/6281299911311" class="btn">Hubungi Saya via WhatsApp</a>
+    </div>
+</div>
+
+<div style="text-align: center; color: #888; padding: 20px; font-size: 0.8rem;">
+    &copy; 2026 Nurul Ilham Portofolio
+</div>
+
+</body>
+</html>
